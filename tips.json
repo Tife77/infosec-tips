@@ -3,90 +3,90 @@
         "Day":  "Monday",
         "Time":  "09:30",
         "Slot":  "Mon-AM",
-        "Msg":  "Cloud storage links must be access-controlled. A shared link to a document folder can be accessed by anyone who has it. Always set appropriate permissions and never share sensitive documents via a public link."
+        "Msg":  "Accepting permissions blindly is dangerous. Every permission granted is a potential exposure. Take ten seconds to read what you are agreeing to before clicking Accept."
     },
     {
         "Day":  "Monday",
         "Time":  "12:30",
         "Slot":  "Mon-NOON",
-        "Msg":  "Be aware of who can see your screen in shared spaces, open plan offices, and meeting rooms. A shoulder surfer does not need your password if they can simply read your screen."
+        "Msg":  "Myth: USB devices found anywhere are harmless.  Fact: Unknown USB devices are a common malware delivery method. Malware can execute the moment a drive is plugged in, before you open a single file. Never plug in a USB device you did not receive from IT or a trusted known source."
     },
     {
         "Day":  "Monday",
         "Time":  "15:30",
         "Slot":  "Mon-PM",
-        "Msg":  "Cloud storage links must be access-controlled. A shared link to a document folder can be accessed by anyone who has it. Always set appropriate permissions and never share sensitive documents via a public link."
+        "Msg":  "Accepting permissions blindly is dangerous. Every permission granted is a potential exposure. Take ten seconds to read what you are agreeing to before clicking Accept."
     },
     {
         "Day":  "Tuesday",
         "Time":  "09:30",
         "Slot":  "Tue-AM",
-        "Msg":  "Clicking the wrong Captcha can install malware in under 10 seconds. Scammers create fake Captcha tests which pop-up on your screen asking you to press specific keys in a certain order, and, then Enter. DO NOT FOLLOW THESE PROMPTS. A real Captcha will ONLY ask you to click on images or type in some words, and that is it."
+        "Msg":  "Your digital identity is as valuable as your financial identity. Treat every piece of personal information with the same care you give your bank card or PIN."
     },
     {
         "Day":  "Tuesday",
         "Time":  "12:30",
         "Slot":  "Tue-NOON",
-        "Msg":  "Never process bank detail changes without independent confirmation. If a vendor or employee requests a change to payment details, call them on their known number to confirm before updating records."
+        "Msg":  "If a deal looks too good to be true, it usually is. Fake online stores, too-good-to-be-true investment offers, and suspicious giveaways are designed to steal your card details or personal information."
     },
     {
         "Day":  "Tuesday",
         "Time":  "15:30",
         "Slot":  "Tue-PM",
-        "Msg":  "Clicking the wrong Captcha can install malware in under 10 seconds. Scammers create fake Captcha tests which pop-up on your screen asking you to press specific keys in a certain order, and, then Enter. DO NOT FOLLOW THESE PROMPTS. A real Captcha will ONLY ask you to click on images or type in some words, and that is it."
+        "Msg":  "Your digital identity is as valuable as your financial identity. Treat every piece of personal information with the same care you give your bank card or PIN."
     },
     {
         "Day":  "Wednesday",
         "Time":  "09:30",
         "Slot":  "Wed-AM",
-        "Msg":  "An unescorted visitor can access restricted areas, observe screens, or overhear sensitive conversations within minutes. Always accompany visitors through the office. Ensure they are signed in and badged. Do not leave them unattended, even briefly."
+        "Msg":  "Mobile apps may request access to your contacts, location, camera, and files far beyond what they actually need. Review app permissions regularly and revoke anything that seems unnecessary."
     },
     {
         "Day":  "Wednesday",
         "Time":  "12:30",
         "Slot":  "Wed-NOON",
-        "Msg":  "Myth: MFA makes me completely invincible.  Fact: MFA reduces risk significantly but is not foolproof. Attackers use fake login pages to capture your password and MFA code simultaneously. Never enter your MFA code on a page you reached via a link. Guard your codes jealously."
+        "Msg":  "When shopping online, only enter your card details on websites with https:// in the address bar. Use a dedicated low-limit card or virtual card for online purchases where possible. If a deal looks too good to be true, it almost certainly is."
     },
     {
         "Day":  "Wednesday",
         "Time":  "15:30",
         "Slot":  "Wed-PM",
-        "Msg":  "An unescorted visitor can access restricted areas, observe screens, or overhear sensitive conversations within minutes. Always accompany visitors through the office. Ensure they are signed in and badged. Do not leave them unattended, even briefly."
+        "Msg":  "Mobile apps may request access to your contacts, location, camera, and files far beyond what they actually need. Review app permissions regularly and revoke anything that seems unnecessary."
     },
     {
         "Day":  "Thursday",
         "Time":  "09:30",
         "Slot":  "Thu-AM",
-        "Msg":  "Cybercriminals use fake emails, links, and attachments to steal credentials and compromise organisations. Think before you click. If something feels unusual, report it to IT immediately."
+        "Msg":  "If your official device is lost or stolen while travelling, contact IT immediately; do not wait until you return. Your device can be remotely wiped to protect company and client data, but only if we know quickly."
     },
     {
         "Day":  "Thursday",
         "Time":  "12:30",
         "Slot":  "Thu-NOON",
-        "Msg":  "SMISHING is phishing via SMS. You receive a text that looks like it is from your bank, NIMC, FIRS, or a courier asking you to click a link or call a number urgently. Do not click. Do not call the number in the message. Go directly to the organisation\u0027s official website instead. When in doubt, contact IT."
+        "Msg":  "Even familiar email addresses can be compromised and used for attacks. A message from a colleague\u0027s email is not automatically safe. If the request feels unusual, verify directly with that person before acting."
     },
     {
         "Day":  "Thursday",
         "Time":  "15:30",
         "Slot":  "Thu-PM",
-        "Msg":  "Cybercriminals use fake emails, links, and attachments to steal credentials and compromise organisations. Think before you click. If something feels unusual, report it to IT immediately."
+        "Msg":  "If your official device is lost or stolen while travelling, contact IT immediately; do not wait until you return. Your device can be remotely wiped to protect company and client data, but only if we know quickly."
     },
     {
         "Day":  "Friday",
         "Time":  "09:30",
         "Slot":  "Fri-AM",
-        "Msg":  "Silence allows threats to grow unnoticed. Cybercriminals rely on victims staying quiet out of embarrassment or uncertainty. If you clicked something you should not have, tell IT immediately. It is always better to report than to wait."
+        "Msg":  "Reporting suspicious activity protects everyone. If something does not feel right, an email, a phone call, a request, or someone in an area they should not be, report it to IT immediately. You may be preventing a major breach."
     },
     {
         "Day":  "Friday",
         "Time":  "12:30",
         "Slot":  "Fri-NOON",
-        "Msg":  "Quick reporting helps prevent escalation. The faster an incident is reported, the faster it can be contained. Time is critical in cybersecurity. Do not delay."
+        "Msg":  "\"Accept All Cookies\" may enable extensive tracking of your browsing behaviour across the internet. Choose \"Manage Preferences\" or \"Reject Non-Essential\" where possible. Your data is worth protecting."
     },
     {
         "Day":  "Friday",
         "Time":  "15:30",
         "Slot":  "Fri-PM",
-        "Msg":  "Silence allows threats to grow unnoticed. Cybercriminals rely on victims staying quiet out of embarrassment or uncertainty. If you clicked something you should not have, tell IT immediately. It is always better to report than to wait."
+        "Msg":  "Reporting suspicious activity protects everyone. If something does not feel right, an email, a phone call, a request, or someone in an area they should not be, report it to IT immediately. You may be preventing a major breach."
     }
 ]
